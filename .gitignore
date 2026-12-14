@@ -1,0 +1,13 @@
+outputs/
+build/
+
+*.o
+*.a
+*.so
+*.out
+
+compile_commands.json
+.cache/
+
+.claude/
+CLAUDE.md
